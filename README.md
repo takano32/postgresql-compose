@@ -26,7 +26,7 @@ docker compose down                   # 止める（-v を付けなければデ�
       external: true
   ```
 
-- データは名前付きボリューム `postgresql_pgdata`（`/var/lib/postgresql`）。
+- データはホストの `./data`（コンテナの `/var/lib/postgresql`）。中は uid 999 の持ち物。2026-11-22 に名前付きボリューム `postgresql_pgdata` から移した（古いボリュームは確かめ終わるまで残してある）。
 
 ## データベースを足す
 
