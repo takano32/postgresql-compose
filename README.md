@@ -1,4 +1,4 @@
-# postgresql-docker
+# postgresql-compose
 
 箱に1台の共有 PostgreSQL。PostgreSQL 18（2026-10-16 時点の安定版の最新メジャー、18.6）に
 PGroonga 4.1.0（日本語の全文検索）と pgvector 0.8.7（ベクトル検索）を入れてある。
@@ -7,7 +7,7 @@ PGroonga 4.1.0（日本語の全文検索）と pgvector 0.8.7（ベクトル検
 ## 使い方
 
 ```sh
-cd ~/opt/postgresql-docker
+cd ~/opt/postgresql-compose
 docker compose build
 docker compose up -d
 docker compose logs -f postgresql     # 初回は initdb と initdb.d/ のスクリプトが走る
