@@ -6,7 +6,7 @@ name: postgresql
 services:
   postgresql:
     build: .
-    image: postgresql-compose:18-pgroonga4.1.0-pgvector0.8.7
+    image: postgresql-pgroonga:18-pgroonga4.1.0-pgvector0.8.7
     container_name: postgresql
     restart: unless-stopped
     ports:
