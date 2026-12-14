@@ -9,6 +9,12 @@ services:
     image: postgresql-compose:18.7-pgroonga4.1.0-pgvector0.8.7
     container_name: postgresql
     restart: unless-stopped
+    # 常駐なので、ログを無限に溜めない（json-file の既定は上限が無い。slow query の全文が出るので、最大 250MB で古いものから消える）
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "5"
     ports:
       - "127.0.0.1:5432:5432"
     environment:
